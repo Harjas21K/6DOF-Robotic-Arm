@@ -50,6 +50,14 @@ mechanical compatibility, and electrical requirements.
 
 ## Mechanical Design
 
+## Current Design Progress
+
+### Base Assembly
+![Base Assembly](base%20plate%201.png)
+
+### Integrated Servo Mount
+![Servo Mount](servo%20mount%20part.png)
+
 All original mechanical components are modeled parametrically
 in SolidWorks.
 
