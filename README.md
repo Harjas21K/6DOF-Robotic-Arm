@@ -50,26 +50,6 @@ mechanical compatibility, and electrical requirements.
 
 ## Mechanical Design
 
-### Current Design Progress
-
-#### Base Assembly
-
-<p align="center">
-  <img src="base%20plate%201.png" width="48%">
-  <img src="base%20plate%202.png" width="48%">
-</p>
-
-#### Stabilizer Arm
-
-<p align="center">
-  <img src="stabilizer%20arm.png" width="75%">
-</p>
-
-#### Stationary Housing and Integrated Servo Mount
-
-<p align="center">
-  <img src="servo%20mount%20part.png" width="75%">
-</p>
 
 All original mechanical components are modeled parametrically
 in SolidWorks.
